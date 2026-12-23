@@ -2,10 +2,6 @@
   <h1>Hey There 👋 I am ✨Merbouti Souad✨</h1>
   A phd student in computer science
   <br><br>
-  <a href="https://github.com/sou-design">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Welcome+to+my+profile+%F0%9F%91%8B;I+love+coding+and+design+%F0%9F%8E%A8;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG"/>
-  </a>
-  <br><br>
   <img src="https://media.giphy.com/media/57nf4oyyMmZ2L9QqJN/giphy.gif"/>
 </div>
 
@@ -52,4 +48,3 @@
   <br>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sou-design&hide_border=true" alt="Activity graph" width="100%"/>
 </div>
-
