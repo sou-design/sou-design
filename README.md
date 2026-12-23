@@ -44,7 +44,5 @@
   <img src="https://github-readme-stats.vercel.app/api?username=sou-design&show_icons=true" alt="GitHub stats" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sou-design&layout=compact" alt="Top languages" height="165"/>
   <br>
-  <img src="https://streak-stats.demolab.com?user=sou-design" alt="GitHub streak"/>
-  <br>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sou-design&hide_border=true" alt="Activity graph" width="100%"/>
 </div>
