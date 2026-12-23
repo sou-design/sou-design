@@ -18,10 +18,8 @@
 ## 🛠️ Languages and Tools
 
 <div>
-  <img src="https://img.shields.io/badge/Pharo-3B82F6?style=for-the-badge" alt="Pharo"/>
-  <img src="https://img.shields.io/badge/Smalltalk-1E40AF?style=for-the-badge" alt="Smalltalk"/>
-  <img src="https://img.shields.io/badge/Cormas-16A34A?style=for-the-badge" alt="Cormas"/>
-  <br><br>
+  <img src="https://github.com/pharo-project.png?size=80" title="Pharo" alt="Pharo" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/cormas.png?size=80" title="Cormas" alt="Cormas" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-plain-wordmark.svg" title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
@@ -46,3 +44,4 @@
   <br>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sou-design&hide_border=true" alt="Activity graph" width="100%"/>
 </div>
+
